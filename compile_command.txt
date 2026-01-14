@@ -1,0 +1,3 @@
+gcc hello.c -o hello -I "C:\My_projects\SDL\x86_64-w64-mingw32\include" -L "C:\My_projects\SDL\x86_64-w64-mingw32\lib" -lSDL3
+
+---Need to optimise this.
